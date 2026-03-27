@@ -81,7 +81,7 @@ RUN mkdir -p /zeroclaw-data/.zeroclaw /zeroclaw-data/workspace && \
         'default_temperature = 0.7' \
         '' \
         '[gateway]' \
-        'port = 42617' \
+        'port = 8080' \
         'host = "[::]"' \
         'allow_public_bind = true' \
         'require_pairing = false' \
